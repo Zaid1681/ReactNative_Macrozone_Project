@@ -1,56 +1,156 @@
-# Welcome to your Expo app 👋
+# 🥗 MacroZone — Health & Nutrition Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+MacroZone is a simple yet powerful **health tracking app** built with React Native (Expo) that helps you monitor your daily nutrition intake.
+Track your meals, analyze macros, and stay consistent with reminders — all in one place.
 
-## Get started
+---
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+### 📊 Macro Tracking
 
-2. Start the app
+* Track **Carbohydrates, Proteins, and Fats** for every meal
+* View aggregated macro totals in a clean dashboard
 
-   ```bash
-   npx expo start
-   ```
+### 🍽️ Meal Management
 
-In the output, you'll find options to open the app in a
+* Add meals with detailed macro values
+* View a list of all recorded meals
+* Delete individual meals easily
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 💾 Local Storage (Offline First)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+* Uses **AsyncStorage** to persist data locally
+* No internet required — your data stays on your device
 
-## Get a fresh project
+### 🔔 Smart Reminders
 
-When you're ready, run:
+* Daily meal reminders (Lunch & Dinner)
+* Helps maintain consistency in tracking
+
+### 🧹 Data Management
+
+* Clear all stored data with a single action
+* Reset your tracking anytime
+
+### 📤 Share Your Progress
+
+* Share total macros via:
+
+  * WhatsApp
+  * Clipboard
+  * Other device sharing options
+
+---
+
+## 📱 Tech Stack
+
+* **React Native (Expo)**
+* **Expo Router**
+* **AsyncStorage**
+* **Expo Notifications**
+* **React Hooks (useState, useEffect, useCallback)**
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/your-username/macrozone.git
+cd macrozone
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Install dependencies
 
-### Other setup steps
+```bash
+npm install
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### 3. Run the app
 
-## Learn more
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## ⚠️ Important Note (Notifications)
 
-## Join the community
+Due to Expo SDK changes:
 
-Join our community of developers creating universal apps.
+* Notifications **do not work in Expo Go (Android)**
+* Use one of the following:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+  * Development build:
+
+    ```bash
+    npx expo run:android
+    ```
+  * OR build APK:
+
+    ```bash
+    npx eas build --profile preview --platform android
+    ```
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│
+├── app/                # Screens (Expo Router)
+├── components/         # Reusable UI components
+├── storage/            # AsyncStorage logic
+├── utils/              # Notifications & helpers
+├── styles/             # Global styles
+```
+
+---
+
+## 🧠 How It Works
+
+* Meals are stored locally using **AsyncStorage**
+* Macro totals are calculated dynamically
+* Notifications remind users to log meals daily
+* Sharing feature uses native device capabilities
+
+---
+
+## 📸 Screenshots
+
+*(Add your app screenshots here)*
+
+---
+
+## 🛠️ Future Improvements
+
+* 📅 Weekly / Monthly analytics
+* 🔥 Calorie goals tracking
+* ☁️ Cloud sync (Firebase)
+* 👤 User profiles
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+Feel free to fork the repo and submit a PR.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+Developed by **Zaid Khan**
+
+---
+
+⭐ If you like this project, consider giving it a star!
